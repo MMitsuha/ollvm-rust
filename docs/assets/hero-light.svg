@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="ollvm-rust — 面向 Rust 与 LLVM 18+ 的 C++ IR 代码混淆插件">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBF7"/>
+      <stop offset="52%" stop-color="#FFF7ED"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <radialGradient id="glow-rust" cx="17%" cy="36%" r="48%">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#F97316" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="84%" cy="72%" r="46%">
+      <stop offset="0%" stop-color="#D97706" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#F59E0B" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EA580C" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#EA580C" stop-opacity="0.85"/>
+      <stop offset="56%" stop-color="#D97706" stop-opacity="0.85"/>
+      <stop offset="84%" stop-color="#E11D48" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#E11D48" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1C1917"/>
+      <stop offset="62%" stop-color="#431407"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="emblem-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#B45309" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="frame-clip">
+      <rect x="0.5" y="0.5" width="1199" height="319" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip)">
+    <rect width="1200" height="320" fill="url(#bg-light)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <rect width="1200" height="320" fill="url(#glow-rust)"/>
+    <rect width="1200" height="320" fill="url(#glow-amber)"/>
+
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-line)"/>
+    <rect x="0" y="318" width="1200" height="2" fill="url(#accent-line)" opacity="0.5"/>
+
+    <!-- Bespoke Left Emblem: Control-Flow Flattening Switch-Dispatcher Lattice -->
+    <g transform="translate(130, 160)">
+      <rect x="-60" y="-60" width="120" height="120" rx="22" fill="#FFFFFF" fill-opacity="0.92" stroke="url(#emblem-stroke)" stroke-width="1.6"/>
+      <rect x="-50" y="-50" width="100" height="100" rx="16" fill="none" stroke="#EA580C" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="5 4"/>
+
+      <!-- CFG Dispatcher Diamond in Center -->
+      <polygon points="0,-24 24,0 0,24 -24,0" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.8"/>
+      <polygon points="0,-10 10,0 0,10 -10,0" fill="#EA580C"/>
+
+      <!-- Flattened Basic Block Nodes -->
+      <rect x="-42" y="-40" width="22" height="12" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+      <rect x="20" y="-40" width="22" height="12" rx="3" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.4"/>
+      <rect x="-42" y="28" width="22" height="12" rx="3" fill="#FFEDD5" stroke="#EA580C" stroke-width="1.4"/>
+      <rect x="20" y="28" width="22" height="12" rx="3" fill="#FEF3C7" stroke="#D97706" stroke-width="1.4"/>
+
+      <!-- Dispatch / Loop-back paths -->
+      <path d="M-20,-34 L0,-34 L0,-24" fill="none" stroke="#D97706" stroke-width="1.4"/>
+      <path d="M20,-34 L0,-34" fill="none" stroke="#EA580C" stroke-width="1.4"/>
+      <path d="M-20,34 L0,34 L0,24" fill="none" stroke="#EA580C" stroke-width="1.4"/>
+      <path d="M20,34 L0,34" fill="none" stroke="#D97706" stroke-width="1.4"/>
+      <path d="M-31,-28 L-31,28" fill="none" stroke="#EA580C" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <path d="M31,-28 L31,28" fill="none" stroke="#D97706" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="3 3"/>
+
+      <!-- Accent Nodes -->
+      <circle cx="0" cy="-34" r="2.8" fill="#C2410C"/>
+      <circle cx="0" cy="34" r="2.8" fill="#C2410C"/>
+    </g>
+
+    <!-- Center Typography -->
+    <g transform="translate(232, 8)">
+      <text x="0" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3" fill="#EA580C">LLVM IR OBFUSCATION PLUGIN</text>
+      <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="1" fill="url(#wordmark)">ollvm-rust</text>
+      <text x="0" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16.5" font-weight="400" fill="#57534E">面向 Rust 与 LLVM 18+ 的 C++ IR 代码混淆插件</text>
+
+      <!-- Capability Pills -->
+      <g transform="translate(0, 224)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+        <rect x="0" y="0" width="152" height="28" rx="6" fill="#FFEDD5" stroke="#EA580C" stroke-opacity="0.45"/>
+        <text x="76" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#C2410C">LLVM 18+ Plugin</text>
+
+        <rect x="164" y="0" width="118" height="28" rx="6" fill="#FEF3C7" stroke="#D97706" stroke-opacity="0.45"/>
+        <text x="223" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#B45309">7 IR Passes</text>
+
+        <rect x="294" y="0" width="136" height="28" rx="6" fill="#FFE4E6" stroke="#E11D48" stroke-opacity="0.38"/>
+        <text x="362" y="14.5" text-anchor="middle" dominant-baseline="central" fill="#BE123C">C++17 / CMake</text>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="868" y1="48" x2="868" y2="272" stroke="#E7D5C5" stroke-width="1.2"/>
+
+    <!-- Right Visual Panel: Exact Pass Pipeline -->
+    <g transform="translate(894, 48)" font-family="ui-monospace, 'SFMono-Regular', Menlo, Monaco, Consolas, monospace" font-size="11.5">
+      <rect x="0" y="0" width="276" height="224" rx="10" fill="#FFFFFF" fill-opacity="0.92" stroke="#E7D5C5" stroke-width="1"/>
+      <text x="14" y="24" fill="#C2410C" font-weight="600">LLVMObfuscationx :: irobf</text>
+      <line x1="14" y1="34" x2="262" y2="34" stroke="#F1E5D8" stroke-width="1"/>
+
+      <text x="14" y="56" fill="#78716C">01</text>
+      <text x="38" y="56" fill="#C2410C">-irobf-cie</text>
+      <text x="134" y="56" fill="#292524">Const Int Enc</text>
+
+      <text x="14" y="78" fill="#78716C">02</text>
+      <text x="38" y="78" fill="#C2410C">-irobf-cfe</text>
+      <text x="134" y="78" fill="#292524">Const FP Enc</text>
+
+      <text x="14" y="100" fill="#78716C">03</text>
+      <text x="38" y="100" fill="#B45309">-irobf-cse</text>
+      <text x="134" y="100" fill="#292524">String Encrypt</text>
+
+      <text x="14" y="122" fill="#78716C">04</text>
+      <text x="38" y="122" fill="#EA580C">-irobf-cff</text>
+      <text x="134" y="122" fill="#292524">CFG Flattening</text>
+
+      <text x="14" y="144" fill="#78716C">05</text>
+      <text x="38" y="144" fill="#C2410C">-irobf-indbr</text>
+      <text x="134" y="144" fill="#292524">Indirect Br</text>
+
+      <text x="14" y="166" fill="#78716C">06</text>
+      <text x="38" y="166" fill="#B45309">-irobf-icall</text>
+      <text x="134" y="166" fill="#292524">Indirect Call</text>
+
+      <text x="14" y="188" fill="#78716C">07</text>
+      <text x="38" y="188" fill="#BE123C">-irobf-indgv</text>
+      <text x="134" y="188" fill="#292524">Indirect GV</text>
+
+      <text x="14" y="212" fill="#78716C">Levels: 0..3 | +attr -attr ^attr</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#E7D5C5" stroke-width="1.2"/>
+</svg>
